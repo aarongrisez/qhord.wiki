@@ -1,0 +1,1 @@
+Welcome to the Qhord Development Wiki! Here's where the community of Qhord developers can collaborate to improve the functionality of the application. We're glad you stopped by!

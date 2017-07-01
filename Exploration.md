@@ -1,0 +1,1 @@
+Welcome to the Qhord Exploration Wiki! This is where general users of the application can collaborate to explore issues, strange phenomena, or interesting discoveries that arise using the Qhord App. We're glad you stopped by!

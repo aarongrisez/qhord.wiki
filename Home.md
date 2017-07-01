@@ -2,5 +2,5 @@ Welcome to the Qhord wiki! Unlike some other projects, there are two purposes fo
 
 ***
 
-# Development
-# Exploration
+# [Development](https://github.com/aarongrisez/qhord/wiki/Development)
+# [Exploration](https://github.com/aarongrisez/qhord/wiki/Exploration)
